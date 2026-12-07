@@ -1,4 +1,3 @@
-
 name: Deploy GitHub Pages
 
 on:
@@ -11,17 +10,13 @@ permissions:
   pages: write
   id-token: write
 
-concurrency:
-  group: pages
-  cancel-in-progress: true
-
 jobs:
   deploy:
+    runs-on: ubuntu-latest
+
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
-
-    runs-on: ubuntu-latest
 
     steps:
       - name: Checkout
@@ -30,10 +25,16 @@ jobs:
       - name: Setup Pages
         uses: actions/configure-pages@v5
 
+      - name: Prepare website
+        run: |
+          mkdir public
+          cp -r Codes/* public/
+          cp -r Art public/
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: Codes
+          path: public
 
       - name: Deploy
         id: deployment
