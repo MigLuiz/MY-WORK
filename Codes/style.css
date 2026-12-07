@@ -1,0 +1,259 @@
+body {
+    overflow-y: auto;
+}
+
+/*{LOGO} (image)*/
+#logo {
+    width: 512px; 
+    height: 192px; 
+    
+    text-align: center;
+
+    margin-bottom: 20px;
+
+    animation: showup 1.5s ease forwards;
+}
+
+/*{MAIN FRAME} (main frame)*/
+.main_frame {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;  
+}
+
+/*{HOTBAR} (hotbar frame + btns)*/
+
+/*hotbar frame*/
+.hotbar {
+    background: linear-gradient(to right, rgb(207, 207, 207), rgb(153, 153, 153));
+
+    width: 100%;
+    height: 30px;
+
+    position: absolute;
+    top: 212px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+
+    animation: showup 2.5s ease forwards;
+}
+
+/*hotbar btns*/
+.hotbar_btn {
+    background-color: rgb(255, 254, 254);
+    color: rgb(0, 0, 0);
+
+    width: 100px;
+    height: 100%; 
+
+    border: 2px solid rgb(85, 85, 85);
+    border-radius: 8px;
+
+    font-size: 16px;
+    font-family: Arial;
+
+    cursor: pointer;
+
+    animation: showup 4.5s ease forwards;
+}
+
+#starter_btn {
+    border: 2px solid black;
+    border-radius: 8px;
+}
+
+/*hotbar btns animation*/
+.hotbar_btn:hover {
+    background-color: rgb(189, 189, 189);
+    color: rgb(0, 0, 0);
+
+    opacity: 1;
+
+    width: 100px;
+    height: 100%;
+
+    border: 2px solid black;
+    border-radius: 8px;
+
+    font-size: 19px;
+    font-family: Arial;
+
+    cursor: pointer;
+    transition: background-color 0.3s, font-size 0.3s;
+}
+
+/*BTNs*/
+.btn {
+    background-color: rgb(255, 254, 254);
+    color: rgb(0, 0, 0);
+
+    width: 125px;
+    height: 50px; 
+
+    border: 2px solid rgb(85, 85, 85);
+    border-radius: 8px;
+
+    font-size: 16px;
+    font-family: Arial;
+
+    cursor: pointer;
+
+    animation: showup 4.5s ease forwards;
+}
+
+/*BTNs ANIMATIONS*/
+.btn:hover {
+    background-color: rgb(189, 189, 189);
+    color: rgb(0, 0, 0);
+
+    opacity: 1;
+
+    width: 125px;
+    height: 50px; 
+
+    border: 2px solid black;
+    border-radius: 8px;
+
+    font-size: 19px;
+    font-family: Arial;
+
+    cursor: pointer;
+    transition: background-color 0.3s, font-size 0.3s;
+}
+
+/*{FRAMES SETTINGS} (all + specifications)*/
+.frame {
+    background: linear-gradient(to right, rgb(177, 177, 177), rgb(70, 70, 70));
+    
+    width: 100%; 
+    height: 800px; 
+    
+    position: absolute;
+    top: 300px;
+
+    margin-bottom: 20px;
+    display: none;
+    
+    animation: showup 1.25s ease forwards;
+}
+
+#starter_frame {
+    background: linear-gradient(to top, rgb(255, 255, 255), rgb(139, 139, 139));
+    
+    width: 100%; 
+    height: 360px; 
+
+    display: block;
+
+    animation: showup 1.25s ease forwards;
+}
+
+#contact_frame {
+    width: 100%; 
+    height: 320px; 
+
+    animation: showup 1.25s ease forwards;
+}
+
+#goals_frame {
+    background: linear-gradient(to bottom, rgb(255, 255, 0), rgb(139, 139, 139));
+    
+    width: 100%; 
+    height: 500px; 
+    
+    display: none;
+
+    animation: showup 1.25s ease forwards;
+}
+
+/*{MAIN TITLEs SETTINGS} (all + specifications)*/
+.main_title {
+    font-family: Arial;
+    color: rgb(255, 255, 255);
+
+    animation: showup 1.75s ease forwards;
+}
+
+#starter_title {
+    font-family: Arial;
+    color: rgb(255, 255, 255);
+    text-align: center;
+    
+    animation: showup 2s ease forwards;
+}
+
+.goals_title {
+    font-family: Arial;
+    color: rgb(255, 255, 255);
+    text-align: center;
+    
+    animation: showup 2s ease forwards;
+}
+
+#goals_title {
+    font-size: 50px;
+}
+
+/*{P SETTINGS} (all + specifications)*/
+.p {
+    font-family: Arial;
+    color: rgb(255, 255, 255);
+    font-size: 25px;
+    text-align: left;
+    
+    animation: showup 2s ease forwards;
+}
+
+#starter_topic01_p {
+    font-family: Arial;
+    color: rgb(0, 0, 0);
+    font-size: 16px;
+    text-align: center;
+    
+    animation: showup 2s ease forwards;
+}
+
+.goals_p {
+    font-family: Arial;
+    color: rgb(255, 255, 255);
+    font-size: 20px;
+    text-align: center;
+    
+    animation: showup 2s ease forwards;
+}
+
+/*{CONTAINERS}*/
+.projects_containers {
+    display: flex;
+    justify-content: left;
+    align-items: left;
+    gap: 20px;
+
+    overflow-x: auto;
+
+    animation: showup 2s ease forwards;
+}
+
+.info_containers {
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    gap: 20px;
+
+    animation: showup 2s ease forwards;
+}
+
+/*{FUNCITIONS} (animations)*/
+@keyframes showup {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
